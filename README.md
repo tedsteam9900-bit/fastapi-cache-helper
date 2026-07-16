@@ -1,6 +1,6 @@
 # fastapi-cache-helper
 
-A lightweight, fast, and robust caching decorator for FastAPI endpoints. Supports both Redis and local in-memory caching backends, featuring customizable TTLs, key serialization, and dynamic bypass controls.
+A lightweight, fast, and robust caching decorator for FastAPI endpoints. Supports both Redis and local in-memory caching backends, featuring customizable TTLs, key serialization, and dynamic bypass. controls.
 
 ## Features
 - **In-Memory & Redis Backends**: Seamlessly switch between local memory or a Redis database.
